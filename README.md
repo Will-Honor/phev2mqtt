@@ -68,7 +68,7 @@ Car (Wifi hotspot) ~~wifi~~> Raspberry Pi --ethernet--> home network --> MQTT br
 
  * A Raspberry Pi with built-in Wifi: Pi 3B+, 4, 5 or Zero 2 W. (To boot from USB, as
    recommended below, use a 3B+ or newer. The Zero 2 W has no Ethernet port.)
- * A **USB SSD** or a good-quality USB stick (recommended), or a good SD card
+ * A good-quality **USB stick** (recommended), or a good SD card
  * A decent power supply for your Pi model, and an Ethernet cable to your router
  * The car's Wifi name (SSID, like `REMOTE45xxxx`) and password, from the car's Wifi
    information screen (see the [Mitsubishi instructions](https://www.mitsubishi-motors.com/en/products/outlander_phev/app/remote/))
@@ -79,7 +79,7 @@ Car (Wifi hotspot) ~~wifi~~> Raspberry Pi --ethernet--> home network --> MQTT br
 ### Step 1: Put Raspberry Pi OS on a USB drive (or SD card)
 
 The Pi writes logs constantly. Because of this, an SD card slowly wears out and may
-corrupt after months of 24/7 use. A USB SSD (or stick) is much more reliable, so this guide
+corrupt after months of 24/7 use. A good USB stick is much more reliable, so this guide
 recommends booting from USB. It is the same procedure as for an SD card.
 
 1. Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on your computer.
@@ -100,25 +100,19 @@ recommends booting from USB. It is the same procedure as for an SD card.
    and then **Advanced Options -> Boot Order -> NVMe/USB Boot**, reboot, then shut down and
    move your system to the USB drive. (Menu names can change; see the official docs.)
  * On a Pi 5, use the official power supply: with a weaker one the Pi limits the power to
-   USB devices, which can stop an SSD from working.
+   USB devices, which can stop a stick from working.
 
 More details are in the official documentation:
 [Raspberry Pi hardware / boot options](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)
 and [raspi-config](https://www.raspberrypi.com/documentation/computers/configuration.html).
 
-**Which drive?** (General advice; I haven't tested specific models with this project.)
+**Which stick?** (General advice; I haven't tested specific models with this project.)
 
- * **Best: a small USB SSD**: a portable SSD (e.g. Samsung T7, SanDisk Extreme Portable,
-   Crucial X6) or a SATA/NVMe drive in a USB enclosure. SSDs handle constant small writes
-   far better than flash sticks and are fast enough to make the Pi feel snappier.
- * **A USB stick works**, but pick a quality one with decent write speeds (e.g. SanDisk
-   Extreme / Extreme Pro, Samsung Bar Plus or Fit Plus), not a cheap no-name stick. Sticks
-   wear out and run hot, so they are a step down from an SSD.
+ * Pick a quality stick from a known brand with decent write speeds, e.g. the SanDisk
+   Extreme or Extreme Pro, or the Samsung Bar Plus or Fit Plus. Avoid cheap no-name sticks.
  * **Size:** 32-64 GB is plenty. Bigger gives no benefit here.
- * **Power:** SSDs draw more power than sticks. Use the official power supply for your Pi
-   model, and plug the drive into a blue USB 3 port on a Pi 4 or 5.
- * Avoid drives that need their own power adapter, bargain sticks with unbranded
-   controllers, and "too good to be true" capacities (fake flash drives are common).
+ * Plug it into a blue USB 3 port on a Pi 4 or 5.
+ * Beware of "too good to be true" capacities and prices: fake flash drives are common.
 
 If you stay on an SD card, use a good brand (a high-endurance card for dashcams works well).
 
