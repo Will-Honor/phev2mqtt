@@ -106,6 +106,20 @@ More details are in the official documentation:
 [Raspberry Pi hardware / boot options](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)
 and [raspi-config](https://www.raspberrypi.com/documentation/computers/configuration.html).
 
+**Which drive?** (General advice; I haven't tested specific models with this project.)
+
+ * **Best: a small USB SSD**: a portable SSD (e.g. Samsung T7, SanDisk Extreme Portable,
+   Crucial X6) or a SATA/NVMe drive in a USB enclosure. SSDs handle constant small writes
+   far better than flash sticks and are fast enough to make the Pi feel snappier.
+ * **A USB stick works**, but pick a quality one with decent write speeds (e.g. SanDisk
+   Extreme / Extreme Pro, Samsung Bar Plus or Fit Plus), not a cheap no-name stick. Sticks
+   wear out and run hot, so they are a step down from an SSD.
+ * **Size:** 32-64 GB is plenty. Bigger gives no benefit here.
+ * **Power:** SSDs draw more power than sticks. Use the official power supply for your Pi
+   model, and plug the drive into a blue USB 3 port on a Pi 4 or 5.
+ * Avoid drives that need their own power adapter, bargain sticks with unbranded
+   controllers, and "too good to be true" capacities (fake flash drives are common).
+
 If you stay on an SD card, use a good brand (a high-endurance card for dashcams works well).
 
 ### Step 2: Log in and update the Pi
